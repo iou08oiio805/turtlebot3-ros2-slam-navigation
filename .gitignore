@@ -1,0 +1,16 @@
+﻿build/
+install/
+log/
+*.db3
+*.mcap
+*.bag
+*.zip
+*.tar
+*.tar.gz
+.env
+*.pem
+*.key
+.vscode/
+.idea/
+__pycache__/
+*.pyc
